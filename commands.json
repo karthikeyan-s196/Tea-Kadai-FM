@@ -1,0 +1,22 @@
+{
+  "play": {
+    "name": "play",
+    "description": "Play a song from YouTube"
+  },
+  "pause": {
+    "name": "pause",
+    "description": "Pause current song"
+  },
+  "resume": {
+    "name": "resume",
+    "description": "Resume song"
+  },
+  "skip": {
+    "name": "skip",
+    "description": "Skip current song"
+  },
+  "stop": {
+    "name": "stop",
+    "description": "Stop music and clear queue"
+  }
+}
